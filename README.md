@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Herlan Alan Suherman! 👋
 
-<!--
-**herlanalansuherman31/herlanalansuherman31** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student at **Universitas Djuanda** with a strong passion for **Data Analysis** and **Data Science**. I love exploring complex datasets and turning them into meaningful insights using Python.
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack
+* **Languages:** Python (Primary), SQL, Java, C++
+* **Data Analysis:** Pandas, NumPy, Matplotlib
+* **Tools:** Git, GitHub, Maven, MySQL, Jupyter Notebook
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Current Focus
+- 📈 Deepening my skills in data manipulation and visualization with **Pandas**.
+- 🗄️ Mastering advanced **SQL** queries and database management.
+- 🐍 Building automation scripts with **Python**.
+
+### 📫 Let's Connect!
+* **LinkedIn:** [linkedin.com/in/herlanalansuherman](https://linkedin.com/in/herlanalansuherman)
+* **Instagram:** [@hrlan.aln](https://instagram.com/hrlan.aln)
+* **Email:** i.2510319.unida.ac.id
+
+---
+*"In God we trust, all others must bring data."*
