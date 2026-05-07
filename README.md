@@ -15,7 +15,7 @@ I am a Computer Science student at **Universitas Djuanda** with a strong passion
 ### 📫 Let's Connect!
 * **LinkedIn:** [linkedin.com/in/herlanalansuherman](https://www.linkedin.com/in/herlan-alan-suherman-05478039a?)
 * **Instagram:** [@hrlan.aln](https://instagram.com/hrlan.aln)
-* **Email:** i.2510319.unida.ac.id
+* **Email:** i.2510319@unida.ac.id
 
 ---
 *"In God we trust, all others must bring data."*
